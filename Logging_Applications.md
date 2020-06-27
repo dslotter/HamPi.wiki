@@ -3,7 +3,7 @@
 **TrustedQSL - LotW client**
  - from: http://www.arrl.org/tqsl-download
  - Log Book of the World application
- - TQSL is a trusted library for submitting logs to teh ARRL in an authenticated manner.
+ - TQSL is a trusted library for submitting logs to the ARRL in an authenticated manner.
  - get started here: http://www.arrl.org/quick-start
  - You will need to register your callsign and get a callsign certificate to use this software. There is no charge for this certificate (only for Awards).
  
