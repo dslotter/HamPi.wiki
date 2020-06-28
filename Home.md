@@ -2,8 +2,13 @@ Welcome to the HamPi wiki!
 
 Here you will find more information on each of the Packages in this distributon.
 
+- [[Software Defined Radio|Software_Defined_Radio]]
+  - Support for RTL-SDR, SDRPlay SDR, HackRF SDR
+    - https://www.rtl-sdr.com/
+	- https://www.sdrplay.com/
+	- https://greatscottgadgets.com/hackrf/
 - [[APRS Applications | APRS_Applications]]
-  - APRS "Automatic Position Reporting System" is an digital communication system for real-time exchange of digital information.
+  - APRS "Automatic Position Reporting System" is a digital communication system for real-time exchange of digital information.
 - [[FLDigi Application Suite | FLDigi_Application_Suite]]
   - Amateur Radio Digital Modes operation using a PC.
 - [[Logging Applications |Logging_Applications]]
