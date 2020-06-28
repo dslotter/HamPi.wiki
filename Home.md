@@ -2,6 +2,8 @@ Welcome to the HamPi wiki!
 
 Here you will find more information on each of the Packages in this distributon.
 
+- [[Digital Mode Applications|Digital_Mode_Applications]]
+  - support for modes like JT65, JT9, T10, FT8, FT4, WSPR.
 - [[Software Defined Radio|Software_Defined_Radio]]
   - Support for RTL-SDR, SDRPlay SDR, HackRF SDR
     - https://www.rtl-sdr.com/
