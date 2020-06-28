@@ -1,4 +1,3 @@
-(in alphabetical order)
 
 ### TrustedQSL - LotW client
  - from: http://www.arrl.org/tqsl-download
