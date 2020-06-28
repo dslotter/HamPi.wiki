@@ -4,7 +4,7 @@
 
 ### cw - sound characters as Morse code on the soundcard or console speaker
  - from: http://unixcw.sourceforge.net/about.html
- - an umbrella project for a Linux library and for few Linux applications related to Morse code.
+ - An umbrella project for a Linux library and for few Linux applications related to Morse code.
  - includes:
     - libcw - main package
 	- cw - CW sending 'engine' that reads characters from stdin,  and sounds them on the sound card, console speaker, stdout.
