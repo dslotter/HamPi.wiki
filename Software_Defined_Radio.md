@@ -57,7 +57,7 @@
  - The Quisk transmitter can accept microphone input and send that to your transmitter via a soundcard or Ethernet.
  - For CW, Quisk can mute the audio and substitute a side tone.
  - Quisk can control the HiQSDR, Hermes-Lite hardware, SoftRock hardware for both receive and transmit, SDR-IQ by RfSpace.
- - INITIAL support OF SoapySDR enables connecting many different kinds of SDR hardware to software clients such as Quisk.
+ - Initial support OF SoapySDR enables connecting many different kinds of SDR hardware to software clients such as Quisk.
  - That means that Quisk can be used with many more SDR radios. Support is currently very incomplete.
  - If you have other receive hardware, then change the file quisk_hardware.py to connect your receiver to Quisk.
    - For example, if you change your VFO frequency with a serial port, then you need to change quisk_hardware.py to send characters to the serial port.
