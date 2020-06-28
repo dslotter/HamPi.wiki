@@ -3,7 +3,11 @@ Welcome to the HamPi wiki!
 Here you will find more information on each of the Packages in this distributon.
 
 - [[FLDigi Application Suite | FLDigi_Application_Suite]]
+  - Amateur Radio Digital Modes operation using a PC.
 - [[Logging Applications |Logging_Applications]]
+  - Logging QSOs and contests.
 - [[Winlink Applications |Winlink_Applications]]
+  - Worldwide radio email.
 - [[Morse code Applications |Morse_code_Applications]]
+  - Morse code rig control and training.
 
