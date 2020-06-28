@@ -9,13 +9,13 @@
  - Modern GUI and a powerful command-line interface.
 
 ### ARDOP support for Pat WinLink
- - from: http://www.canta.net/users/john.wiseman/Documents/ARDOPC.html
- - https://github.com/DigitalHERMES/ardopc
+ - from: https://github.com/DigitalHERMES/ardopc
  - ARDOP (Amateur Radio Digital Open Protocol) TNC and SDR modem implementation by John Wiseman (GM8BPQ).
  - ardopc is a command line program. If run without parameters it listens on port 8515, uses the virtual sound device ARDOP.
 
 ### ARDOP-GUI - Provides graphical representation of ARDOP connections
- - from: https://www.canta.net/users/john.wiseman/Downloads/Beta/
+ - from: https://github.com/DigitalHERMES/ardopc
+ - source: https://www.canta.net/users/john.wiseman/Downloads/Beta/
  
 ### Find ARDOP - Retrieves local ARDOP sources from
  - from: https://github.com/km4ack/pi-scripts
