@@ -1,6 +1,6 @@
 ## FLDigi Application Suite from W1HKJ.
 
-It is a computer program intended for Amateur Radio Digital Modes operation using a PC (Personal Computer).
+This suite of programs enable Amateur Radio Digital Modes operation using a PC (Personal Computer).
 Fldigi operates in conjunction with a conventional HF SSB radio transceiver, and uses the PC sound card as the main means of input and output to the radio.
 The software also controls the radio by means of another connection, typically a serial port.
 
@@ -30,6 +30,9 @@ Fldigi includes all the popular modes, such as DominoEX, MFSK16, PSK31, and RTTY
 
 ### flarq - ARQ data transfer utility for fldigi
  - from: http://www.w1hkj.com/
+ - Automatic repeat request (ARQ) is an error-control method for data transmission.
+ - ARQ uses acknowledgements and timeouts to achieve reliable data transmission over an unreliable service.
+ - If the sender does not receive an acknowledgment before the timeout, it usually re-transmits the packet until the sender receives an acknowledgment or exceeds a predefined number of retransmissions.
  
 ### flcluster - Telnet client to remote DX Cluster Servers
  - from: http://www.w1hkj.com/
