@@ -3,7 +3,7 @@ Welcome to the HamPi wiki!
 Here you will find more information on each of the Packages in this distributon.
 
 - [[Antenna Ham Radio Applications | Antenna_Ham_Radio_Applications]]
-  - 
+  - Design and analysis software for Antennas.
 - [[Digital Mode Applications|Digital_Mode_Applications]]
   - support for modes like JT65, JT9, T10, FT8, FT4, WSPR.
 - [[Software Defined Radio|Software_Defined_Radio]]
