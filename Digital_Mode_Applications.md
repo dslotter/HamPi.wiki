@@ -1,5 +1,5 @@
 
-### WSJT-X - Weak Signal (FT8, FT4, etc.) by https://www.qrz.com/d/K1JT  W1JT
+### WSJT-X - Weak Signal (FT8, FT4, etc.) by W1JT
  - from: https://physics.princeton.edu/pulsar/k1jt/wsjtx.html
  - Implements communication protocols or "modes" called FT4, FT8, JT4, JT9, JT65, QRA64, ISCAT, MSK144, and WSPR.
  - Also protocol "Echo" for detecting and measuring your own radio signals reflected from the Moon.
@@ -27,7 +27,7 @@
  - Multimode support:
    - JT65, JT9, T10, FT8, FT4, WSPR 
  
-### JS8Call - Messaging built on top of FT8 protocol by https://www.qrz.com/d/kn4crd/  KN4CRD
+### JS8Call - Messaging built on top of FT8 protocol by KN4CRD
  - from: http://js8call.com/ 
  - JS8Call uses the JS8 Digital Mode providing weak signal keyboard to keyboard messaging.
  - The idea is to take the robustness of FT8 mode and layer on a messaging and network protocol for weak signal communication on HF with a keyboard-to-keyboard interface.
