@@ -2,7 +2,7 @@ Welcome to the HamPi wiki!
 
 Here you will find more information on each of the Packages in this distributon.
 
-- [[General_Ham_Radio_Applications | General Ham Radio Applications]]
+- [[General Ham Radio Applications | General_Ham_Radio_Applications]]
   - Main set of general tools.
 - [[Antenna Ham Radio Applications | Antenna_Ham_Radio_Applications]]
   - Design and analysis software for Antennas.
