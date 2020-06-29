@@ -16,5 +16,6 @@
  - Xnecview is a program for visualizing the input and output files of the NEC antenna simulation software.
  
 ### yagiuda - software to analyse performance of Yagi-Uda antennas
- - from: https://www.dhars.org.uk/members_pages/G8WRB/
+ - from: https://www.g8wrb.co.uk/yagi/
+ - Instructions for designing a new antenna or for evaluating an existing design are at the link above.
  
