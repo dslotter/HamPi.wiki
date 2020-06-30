@@ -28,6 +28,13 @@
    - Spectrum analyzer mode where all signal processing is disabled.
    - Basic remote control through TCP connection. Streaming audio output over UDP.
   - Video playlist: https://www.youtube.com/playlist?list=PL5942DED0157ECABD
+
+### Airspy - SDR for HF, VHF
+ - from: 
+ - Airspy can be used as a high performance SDR receiver capable of streaming separate chunks of the spectrum to multiple clients over the LAN or the Internet.
+ - Supports Airspy hardware and RTL-SDR.
+ - An autonomous ADSB station.
+ - Has many plugins - some available for Linux.
  
 ### SDRAngel - SDR player
  - from: https://github.com/f4exb/sdrangel, https://github.com/f4exb/sdrangelcli
