@@ -29,8 +29,8 @@
    - Basic remote control through TCP connection. Streaming audio output over UDP.
   - Video playlist: https://www.youtube.com/playlist?list=PL5942DED0157ECABD
 
-### Airspy - SDR for HF, VHF
- - from: 
+### Airspy, SDRSharp - SDR for HF, VHF
+ - from: https://airspy.com/
  - Airspy can be used as a high performance SDR receiver capable of streaming separate chunks of the spectrum to multiple clients over the LAN or the Internet.
  - Supports Airspy hardware and RTL-SDR.
  - An autonomous ADSB station.

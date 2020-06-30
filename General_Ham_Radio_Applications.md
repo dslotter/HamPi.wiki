@@ -108,6 +108,13 @@
    - Processed output from the program 'top'
    - Raw data from the lscpu command
 
+### BOINC - donate CPU downtime to projects
+ - from: https://boinc.berkeley.edu/
+ - BOINC lets you donate your idle computer time to science projects like:
+  - SETI@home, Climateprediction.net, Rosetta@home,
+  - World Community Grid, and many others.
+ - After installing BOINC on your computer, you can connect it to as many of these projects as you like.
+
 ### VOACAP - HF propagation prediction
  - from: https://www.qsl.net/hz1jw/voacapl/index.html
  - VOACAP HF Circuit Prediction engine
