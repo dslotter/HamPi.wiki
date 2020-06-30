@@ -9,7 +9,7 @@
 
 ### grig - graphical user interface to the Ham Radio Control Liraries
  - from: http://sourceforge.net/projects/groundstation
- - Ground Station Software Suite hosts the Grig communication radio control.
+ - Ground Station Software Suite hosts the Grig communication radio protocol.
 
 ### CHIRP - Radio Programming Software
  - from: https://chirp.danplanet.com/
@@ -29,20 +29,20 @@
  - When connected to a transceiver, can be an advanced repeater system or operate on a simplex channel.
  - Qtel, the Qt EchoLink client, is a graphical application used to access the EchoLink network.
  - Examples of Voice services are:
-   - Help – A help system
-   - Parrot – Play back everything that is received
-   - EchoLink – Connect to other EchoLink stations
-   - DtmfRepeater – Repeater received DTMF digits
-   - TclVoiceMail – Send voice mail to other local users
-   - PropagationMonitor – Announce propagation warnings from dxmaps.com
-   - SelCall – Send selective calling sequences by entering DTMF codes
+   - Help – A help system.
+   - Parrot – Play back everything that is received.
+   - EchoLink – Connect to other EchoLink stations.
+   - DtmfRepeater – Repeater received DTMF digits.
+   - TclVoiceMail – Send voice mail to other local users.
+   - PropagationMonitor – Announce propagation warnings from dxmaps.com.
+   - SelCall – Send selective calling sequences by entering DTMF codes.
 
 ### QSSTV - Slow Scan TV (e.g. "Fax")
  - from: http://users.telenet.be/on4qz/index.html
  - QSSTV is a program for receiving and transmitting SSTV and HAMDRM (sometimes called DSSTV).
  - FAQ at: http://users.telenet.be/on4qz/qsstv/faq.html
- - rig control via HamLib.
- - has template editor vor image control.
+ - Rig control via HamLib.
+ - Has template editor for image control.
  - Three main windows:
    - Receive window: Receive functions for SSTV and DRM.
    - Transmit window: Transmit functions for SSTV and DRM and camera control.
@@ -69,7 +69,7 @@
    - SSB receiver or transceiver,
    - FreeDV software
    - One (receive only) or two sound cards + cables.
-	or:
+ - or:
    - An SM1000 Digital Voice Adaptor and cables to connect the SM1000 to your SSB radio.
 
 ### BlueDV - Client for D-Star and DMR
@@ -85,7 +85,7 @@
  - from: https://github.com/8cH9azbsFifZ/WsprryPi
  - Raspberry Pi bareback LF/MF/HF/VHF WSPR transmitter.
  - Makes a very simple WSPR beacon from your RasberryPi.
-  - connecting GPIO port to Antenna (and LPF).
+   - connecting GPIO port to Antenna (and LPF).
  - Operates on LF, MF, HF and VHF bands from 0 to 250 MHz.
  - Note that system time is used to determine the start of a WSPR transmissions.
    - So keep the system time synchronised within 1sec precision e.g. use NTP network time synchronisation.
@@ -104,7 +104,7 @@
  - from: http://www.w1hkj.com/pi3/
  - Samples and displays various operating parameters of the Raspberry Pi.
    - CPU temperature, CPU load percentage
-   - data from the /proc/stat file
+   - Data from the /proc/stat file
    - Processed output from the program 'top'
    - Raw data from the lscpu command
 
@@ -117,7 +117,7 @@
 
 ### VOACAP - HF propagation prediction
  - from: https://www.qsl.net/hz1jw/voacapl/index.html
- - VOACAP HF Circuit Prediction engine
+ - VOACAP HF Circuit Prediction engine.
  - GUI provided by pythonProp (a collection of Python scripts).
 
 ### GPS Support
@@ -146,8 +146,8 @@
 ### twHamQTH - an online callsign look up program
  - from: http://wa0eir.bcts.info/twhamqth.html
  - Uses a free XML feed from the HamQTH.com website of Petr, OK2CQR.
- - callsign database has over 1.5 million callsigns.
- - Given a ham radio callsign, twHamQTH will display:
+ - Callsign database has over 1.5 million callsigns.
+ - Given a ham radio callsign, it will display:
    - name, address, city and country of the station.
  - About 40 pieces of the station data are downloaded and can be shared with other programs.
 
@@ -218,7 +218,7 @@
 
 ### glfer - Spectrogram display and QRSS keyer
  - from: https://www.qsl.net/in3otd/
- - spectrum analyzer updated to use GTK+ 2.0 and has some new additional features:
+ - Spectrum analyzer updated to use GTK+ 2.0 and has some new additional features:
    - new spectral estimator,
    - several spectrum averaging modes.
    - CPU load has been greatly reduced.
@@ -242,8 +242,8 @@
 
 ### fccexam - Study tool for USA FCC commercial radio license exams
  - from: https://www.qrz.com/db/AC6SL
- - fccexam is an interactive study guide for USA FCC commercial radio exams.
- - question pool choices:
+ - An interactive study guide for USA FCC commercial radio exams.
+ - Question pool choices:
    - T1 First Class Radiotelegraph: elements 1, 5, 6.
    - T2 Second Class Radiotelegraph: elements 1, 5, 6.
    - T3 Third Class Radiotelegraph: elements 1, 5.
@@ -304,17 +304,17 @@
 
 ### splat - analyze point-to-point terrestrial RF communication links
  - from: http://www.qsl.net/kd2bd/splat.html
- - an RF Signal Propagation, Loss, And Terrain analysis tool for the electromagnetic spectrum between 20 MHz and 20 GHz.
- - provides site engineering data such as the great circle distances and bearings between sites,
+ - An RF Signal Propagation, Loss, And Terrain analysis tool for the electromagnetic spectrum between 20 MHz and 20 GHz.
+ - Provides site engineering data such as the great circle distances and bearings between sites,
    - antenna elevation angles (uptilt), depression angles (downtilt), 
    - antenna height above mean sea level, antenna height above average terrain, 
    - bearings and distances to known obstructions based on map and SSRTM elevation data,
    - path loss and field strength and Irregular Terrain With Obstructions (ITWOM v3.0) model,
    - minimum antenna height requirements needed to establish line-of-sight communication paths.
- - produces:
+ - Produces:
    - reports, graphs, highly detailed and carefully annotated topographic maps
    - showing line-of-sight paths, path loss, field strength, and expected coverage areas of transmitters and repeater systems.
- - interoperates with Xastir.
+ - Interoperates with Xastir.
  
 ### wwl - Calculates distance and azimuth between two Maidenhead locators
  - from: https://www.qrz.com/db/VA3DB
