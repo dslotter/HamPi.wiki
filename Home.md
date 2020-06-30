@@ -1,6 +1,6 @@
 Welcome to the HamPi wiki!
 
-Here you will find more information on each of the Packages in this distributon.
+Here you will find more information on each of the Packages in this Raspbian based distributon.
 
 - [[General Ham Radio Applications | General_Ham_Radio_Applications]]
   - Main set of general tools.
@@ -24,3 +24,4 @@ Here you will find more information on each of the Packages in this distributon.
 - [[Morse code Applications |Morse_code_Applications]]
   - Morse code rig control and training.
 
+Plus >30 desktop wallpapers.

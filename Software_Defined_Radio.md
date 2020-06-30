@@ -29,7 +29,7 @@
    - Basic remote control through TCP connection. Streaming audio output over UDP.
   - Video playlist: https://www.youtube.com/playlist?list=PL5942DED0157ECABD
 
-### Airspy, SDRSharp - SDR for HF, VHF
+### Airspy, SDRSharp - Software Defined Radio (SDR)
  - from: https://airspy.com/
  - Airspy can be used as a high performance SDR receiver capable of streaming separate chunks of the spectrum to multiple clients over the LAN or the Internet.
  - Supports Airspy hardware and RTL-SDR.
@@ -69,6 +69,16 @@
  - If you have other receive hardware, then change the file quisk_hardware.py to connect your receiver to Quisk.
    - For example, if you change your VFO frequency with a serial port, then you need to change quisk_hardware.py to send characters to the serial port.
    - The file quisk_hardware.py is written in the Python programming language and is easy to modify.
+
+### Spark SDR - Software Defined Radio (SDR)
+ - from: http://www.ihopper.org/radio/
+ - for Hermes Lite and openHPSDR sdr radios.
+ - Features:
+   - connect to multiple radios at a time each with as many receivers as they support.
+   - The rx and tx bandpass filters use a partitioned fft fir which reduces latency.
+   - Touch friendly UI
+ - Transmission currently only works with the hermes lite.
+ - Receive should work for other openHPSDR compatible radios but some features such as filter switching may not work.
 
 ## SoapySDR - Suite of programs
  - From: https://github.com/pothosware/SoapySDR/wiki
