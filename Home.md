@@ -1,4 +1,4 @@
-Welcome to the HamPi wiki!
+[[Welcome to the HamPi wiki! | Welcome-to-the-HamPi-Wiki]]
 
 Here you will find more information on each of the Packages in this Raspbian based distributon.
 
