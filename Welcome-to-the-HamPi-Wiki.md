@@ -4,8 +4,8 @@ The goal of this wiki is to document the package, to provide information to Oper
 
 The List of Software packages will contain basic information about the package.
 * URL of Developer
-* Description of App or Program
-** The description will vary based on the type of program involved
+* Description of App or Program 
+     * The description will vary based on the type of program involved
 * Info collated by:
 
 It should be noted the documentation for HamPi is based here at GitHub.
