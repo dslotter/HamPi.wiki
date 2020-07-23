@@ -4,7 +4,7 @@ Here you will find more information on each of the Packages in this Raspbian bas
 
 - [[General Ham Radio Applications | General_Ham_Radio_Applications]]
   - Main set of general tools.
-- [[Antenna Ham Radio Applications | Antenna_Ham_Radio_Applications]]
+- [[Antenna Applications | Antenna_Ham_Radio_Applications]]
   - Design and analysis software for Antennas.
 - [[Digital Mode Applications|Digital_Mode_Applications]]
   - support for modes like JT65, JT9, T10, FT8, FT4, WSPR.
