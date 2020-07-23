@@ -3,13 +3,9 @@
 The goal of this wiki is to document the package, to provide information to Operators, both experienced and newly licensed about the various packages chosen, their capabilities and what each can be used for. The more experienced Amateur would need more advanced information to choose implementation strategies.
 
 The List of Software packages will contain basic information about the package.
-* Version # (on HamPi Image)
-* Date (Year) of Last Version Release
-* Description of App or Program
 * URL of Developer
-* Does it require other programs or modules from the Developer
-  * if so are these on the HamPi 
-* Rig control Capabilities
+* Description of App or Program
+** The description will vary based on the type of program involved
 * Info collated by:
 
 It should be noted the documentation for HamPi is based here at GitHub.
