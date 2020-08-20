@@ -27,3 +27,5 @@ Here you will find more information on each of the Packages in this Raspbian bas
 Plus >30 desktop wallpapers.
 
 - [[Building HamPi from source |Building-HamPi-from-source]]
+
+- [[PowerPoint Presentation: Getting started with HamPi |Getting_started_with_HamPi.pptx]]
