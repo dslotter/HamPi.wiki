@@ -25,3 +25,5 @@ Here you will find more information on each of the Packages in this Raspbian bas
   - Morse code rig control and training.
 
 Plus >30 desktop wallpapers.
+
+- [[Building HamPi from source |Building-HamPi-from-source]]
