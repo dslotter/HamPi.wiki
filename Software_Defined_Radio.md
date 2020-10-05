@@ -112,6 +112,8 @@
 	   - Covers 0.150 to 2000 MHz, 16 bit ADC with 192 kHz bandwidth.
    - SoapySDROsmoSDR - support for OsmoSDR
      - from: https://github.com/pothosware/SoapyOsmo/wiki
+   - SoapySDRPlay - support for SDRPlay
+	- from: https://github.com/pothosware/SoapySDRPlay
    - SoapySDRPlutoSDR - support for Pluto SDR
 	 - from: https://github.com/pothosware/SoapyPlutoSDR
 	 - device - https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/ADALM-PLUTO.html
@@ -135,8 +137,3 @@
  
 ### SoapySDR - Vendor and platform neutral SDR support lirary
  - from: https://github.com/pothosware/SoapySDR
- 
-### SoapySDRPlay - Soapy SDR module for SDRPlay
- - from: https://github.com/pothosware/SoapySDRPlay
- 
-### 
