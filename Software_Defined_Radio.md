@@ -93,15 +93,34 @@
 ### SoapyAudio - Soapy SDR plugin for Audio devices
  - from: https://github.com/pothosware/SoapyAudio
  
-### SoapyHackRF - SoapySDR HackRF module
- - from: https://github.com/pothosware/SoapyHackRF
- 
 ### SoapyMultiSDR - Multi-device support module for SoapySDR
  - from: https://github.com/pothosware/SoapyMultiSDR
  - docs: https://github.com/pothosware/SoapyMultiSDR/wiki
  
 ### SoapyNetSDR - Soapy SDR module for NetSDR protocol
  - from: https://github.com/pothosware/SoapyNetSDR
+ - enables support for the following modules:
+   - SoapyHackRF - SoapySDR HackRF module
+     - from: https://github.com/pothosware/SoapyHackRF
+   - SoapyRTLSDR - Soapy SDR module for RTL SDR US dongle
+     - from: https://github.com/pothosware/SoapyRTLSDR
+   - SoapySDRFUNcube - support for the Funcube Dongles
+	 - from: https://github.com/pothosware/SoapyFCDPP
+	 - Support for original Funcube Dongle Pro receiver:
+	   - Covers 64 to 1700 MHz, 16 bit ADC, 96 kHz bandwidth.
+	 - Support for Funcube Dongle Pro+ receiver:
+	   - Covers 0.150 to 2000 MHz, 16 bit ADC with 192 kHz bandwidth.
+   - SoapySDROsmoSDR - support for OsmoSDR
+     - from: https://github.com/pothosware/SoapyOsmo/wiki
+   - SoapySDRPlutoSDR - support for Pluto SDR
+	 - from: https://github.com/pothosware/SoapyPlutoSDR
+	 - device - https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/ADALM-PLUTO.html
+   - SoapySDRRedPitaya - support for Red Pitaya SDR
+     - from: https://github.com/pothosware/SoapyRedPitaya
+   - SoapyUHD - support for Ettus ResearchUHD SDR
+     - from: https://github.com/pothosware/SoapyUHD
+   - SoapySDRVOLKConverters - support for VOLK-based type converters
+     - from: https://github.com/pothosware/SoapyVOLKConverters
  
 ### SoapyRemote - Use any Soapy SDR remotely
  - from: https://github.com/pothosware/SoapyRemote
@@ -114,13 +133,10 @@
    - aid in embedded-device development or a work-around for software issues,
    - adapt an IPv4 SDR for an IPv6 network.
  
-### SoapyRTLSDR - Soapy SDR module for RTL SDR US dongle
- - from: https://github.com/pothosware/SoapyRTLSDR
- - Detects the attached device .
- 
 ### SoapySDR - Vendor and platform neutral SDR support lirary
  - from: https://github.com/pothosware/SoapySDR
  
 ### SoapySDRPlay - Soapy SDR module for SDRPlay
  - from: https://github.com/pothosware/SoapySDRPlay
  
+### 

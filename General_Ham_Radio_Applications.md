@@ -162,6 +162,12 @@
  - Program to decode faxes off a radio.
  - Features on-the-fly image adjustments and control over a wide array of receiving options.
 
+### adifmerg - merge tool for common HAM interchage file format
+ - from: https://github.com/oh7bf/adifmerg
+ - Console-based utility program for converting, checking and merging ADIF files.
+ - ADIF is an open standard for exchange of data between ham radio software packages available from different vendors.
+ - ADIF org - https://www.adif.org/
+
 ### colrconv - convers client with sound and ncurses color support
  - from: http://db0fhn.efi.fh-nuernberg.de/doku.php?id=radio:db0fhn:convers
  - Colrconv is a modified version of VA3DP's ttylink client.
@@ -224,6 +230,15 @@
    - CPU load has been greatly reduced.
    - allows selection of any device in /dev as the control device for the transmitter.
 
+### Lopora - Low Power Radio. QRSS.
+ - from: https://www.qsl.net/pa2ohh/11lop.htm
+ - Very low CW speed. A point lasts 3 or 6 seconds. 10 minute repeats are common.
+ - Very low power. E.g. 10 mW from Holland to Spain (1500 km).
+ - Most activities can be found in a band of only 200 Hz, namely 10,140.000 kHz +/- 100 Hz in the 30 meters band.
+ - This band is only just as wide as a very narrow CW filter and cannot be detected by ear.
+ - Results are uploaded to a website so you can see if your MEPT beacon is received by this QRSS grabber.
+ - 10 to 20 minute time interval repeats means stacking can strengthen weak signals.
+
 ### Xdx - tcp/ip DX-cluster and ON4KST chat client
  - from: https://github.com/N0NB/xdx, https://sourceforge.net/projects/xdxclusterclient/
  - A DX Cluster is a means for Amateur Radio operators to tell each other about DX stations in realtime.
@@ -264,6 +279,11 @@
  - Contains algorithms to demodulate and decode AIS messages sent by ships and coast stations.
  - You will need to connect it to the discriminator output of a VHF receiver to make it work.
 
+### HamClock - 
+ - from: https://www.clearskyinstitute.com/ham/HamClock/
+ - GUI HamClock by WB0OEW
+ - Lots of useful info.
+ 
 ### hamexam - Study guide for USA FCC amateur radio license examinations
  - from: https://www.qrz.com/db/AC6SL
  - Hamexam is an interactive study tool for the 3 USA FCC amateur radio (ham radio) question pools.
@@ -294,7 +314,7 @@
    - Plots of amplitude, frequency, phase and IQ samples,
    - Cursors for measuring period, symbol rate and extracting symbols,
    - Export of selected time period, filtered samples and demodulated data.
-
+ 
 ### predict-gsat - Graphical Predict client
  - from: https://github.com/kd2bd/predict/
  - Satellite tracking, orbital prediction
@@ -315,7 +335,14 @@
    - reports, graphs, highly detailed and carefully annotated topographic maps
    - showing line-of-sight paths, path loss, field strength, and expected coverage areas of transmitters and repeater systems.
  - Interoperates with Xastir.
- 
+
+### PyBombs - (Python Bundles Overlay Managed Build System)
+ - from:  
+ - A meta-package manager that can install packages from source or using the local package manager(s).
+ - Designed for use by users of the GNU Radio project, which is extended by a large number of out-of-tree modules (OOTs).
+ - PyBOMBS is a recipe-based system and can easily mix and match installations from different sources.
+ - Cross-compilation works transparently.
+
 ### wwl - Calculates distance and azimuth between two Maidenhead locators
  - from: https://www.qrz.com/db/VA3DB
  - Given two Maidenhead locators, wwl calculates distance (qrb) and azimuth.

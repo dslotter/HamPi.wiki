@@ -1,4 +1,12 @@
 
+AX.25 support is included in the Linux kernel.
+
+### AMBESERVER - 
+ - from: http://www.pa7lim.nl/ambeserver/
+ - AMBEserver (former dv3000d) provides access to the NWDR AMBE series of products.
+ - Makes the AMBE3000R™ chip available via the network using UDP frames (capable of vocoding audio for D-Star, DMR, and P.25 Phase 2 HR)
+ 
+ 
 ### WSJT-X - Weak Signal (FT8, FT4, etc.) by W1JT
  - from: https://physics.princeton.edu/pulsar/k1jt/wsjtx.html
  - Implements communication protocols or "modes" called FT4, FT8, JT4, JT9, JT65, QRA64, ISCAT, MSK144, and WSPR.
@@ -62,7 +70,17 @@
    - With receive working, click on TX. A clean-sounding warbling tone should come from the speakers. If the tone is raspy, the 
    OutputLevel is too high. Type some words in the window to the right of the TX/RX button. The warbling sound should vary as your
    typed words appear in the Rx window above. Click on the TX/RX button to return to receive mode.
- 
+
+### linpac - packet radio terminal
+ - from: http://linpac.sourceforge.net/overview.php
+ - Text-mode (console or terminal window) user interface, driven by commands.
+ - Basic set of applications which are commonly used and are expected in every packet radio terminal.
+   - Eight channels for simultaneous connections.
+   - Completely reconfigurable reactions to incomming connections.
+   - Station database that allows specifying a set of features for each callsign.
+   - Automatic logbook
+   - File transfer protocols: autobin, yapp.
+
 ### multimon - multimon - program to decode radio transmissions
  - from: https://sourceforge.net/projects/multimon/
  - Multimon is a digital baseband audio protocol decoder useful for demodulating AFSK, FSK, HAPN, ZVEI, POCSAG, and DTMF signaling.
