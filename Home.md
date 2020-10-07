@@ -5,7 +5,7 @@ The goal of this wiki is to document the HamPi Distribution with a broad overvie
 So Operators can see what each package is used for.
 The more experienced Amateur will need to follow the links to more advanced information.
 
-The documentation for HamPi is based here at the [GitHub wiki](https://github.com/dslotter/HamPi/wiki).
+The documentation for HamPi is based here at the [GitHub wiki](https://github.com/dslotter/HamPi/wiki).  
 There is also a forum group for practical help at Groups.io here - [HamPi Forum](https://groups.io/g/Ham-Pi),  
 The HamPi Wiki is for software in the HamPi package. Information regarding OS issues would be found in a Raspbian oriented Wiki.
 
