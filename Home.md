@@ -1,13 +1,22 @@
-[[Welcome to the HamPi wiki! | Welcome-to-the-HamPi-Wiki]]
+# Welcome to the Wiki for HamPi.
+####(Version 1.1 documentation)
 
-Here you will find more information on each of the Packages in this Raspbian based distributon.
+The goal of this wiki is to document the HamPi Distribution with a broad overview of, and links to, all included programs.
+So Operators can see what each package is used for.
+The more experienced Amateur will need to follow the links to more advanced information.
+
+The documentation for HamPi is based here at the [GitHub wiki](https://github.com/dslotter/HamPi/wiki).
+There is also a forum group for practical help at Groups.io here - [HamPi Forum](https://groups.io/g/Ham-Pi),  
+The HamPi Wiki is for software in the HamPi package. Information regarding OS issues would be found in a Raspbian oriented Wiki.
+
+The Package categories:
 
 - [[General Ham Radio Applications | General_Ham_Radio_Applications]]
   - Main set of general tools.
 - [[Antenna Applications | Antenna_Ham_Radio_Applications]]
   - Design and analysis software for Antennas.
 - [[Digital Mode Applications|Digital_Mode_Applications]]
-  - support for modes like JT65, JT9, T10, FT8, FT4, WSPR.
+  - Support for modes like JT65, JT9, T10, FT8, FT4, WSPR.
 - [[Software Defined Radio|Software_Defined_Radio]]
   - Support for RTL-SDR, SDRPlay SDR, HackRF SDR
     - https://www.rtl-sdr.com/
@@ -27,5 +36,4 @@ Here you will find more information on each of the Packages in this Raspbian bas
 Plus >30 desktop wallpapers.
 
 - [[Building HamPi from source |Building-HamPi-from-source]]
-
 - [[PowerPoint Presentation: Getting started with HamPi |Getting_started_with_HamPi.pptx]]
