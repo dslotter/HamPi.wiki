@@ -52,7 +52,13 @@
    - AM, FM demodulation, etc
    - capable of driving SDR transmitters in a reversed flow:
      - produces digital samples that are sent to a SDR transmitter to eventually produce an RF signal.
- 
+
+### leansdr - Receive DATV transmissions from the ISS with a RTL-SDR dongle
+ - from: https://github.com/pabr/leansdr
+ - Currently the main application is leandvb.
+ - uses leandvb a DVB-S demodulator
+   - from: http://www.pabr.org/radio/leandvb/leandvb.en.html
+
 ### lysdr - Simple software-defined radio
  - from: https://github.com/gordonjcp/lysdr
  - simple software-defined radio.
