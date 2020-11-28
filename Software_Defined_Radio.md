@@ -1,3 +1,11 @@
+### Acarsdec -  multi-channels acars decoder with built-in rtl_sdr, airspy front end
+ - from: https://github.com/TLeconte/acarsdec
+ - _Aircraft Communications Addressing and Reporting System_ is a digital datalink system for transmission of short messages between aircraft and ground stations via airband radio or satellite.
+ - Multi-channel decoding is very useful with broadband devices such as the RTLSDR dongle,  AIRspy and SDRplay.
+ - Allows the user to directly monitor to up to 8 different frequencies simultaneously with very low cost hardware.
+   - error detection AND correction
+ - acarsserv is a companion program for acarsdec.
+   - listens to acars messages on UDP from one or more acarsdec processes and stores them in an sqlite database.
 
 ### CubicSDR - Software Defined Radio receiver
  - from: https://cubicsdr.com/
