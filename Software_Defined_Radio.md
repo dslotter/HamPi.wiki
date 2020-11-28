@@ -70,6 +70,16 @@
    - For example, if you change your VFO frequency with a serial port, then you need to change quisk_hardware.py to send characters to the serial port.
    - The file quisk_hardware.py is written in the Python programming language and is easy to modify.
 
+### rpitx - general radio frequency transmitter for Raspberry Pi
+ - from: https://github.com/F5OEO/rpitx
+ - a general radio frequency transmitter for Raspberry Pi which doesn't require any other hardware unless filter to avoid intererence.
+ - made for educational on RF system. It has not been tested for compliance with regulations governing transmission of radio signals. 
+   - You are responsible for using your Raspberry Pi legally.
+ - can handle frequencies from 5 KHz up to 1500 MHz.
+ - forum: https://groups.io/g/rpitx
+ - Plug a wire on GPIO 4, (Pin 7 of the GPIO header). This acts as the antenna.
+   - Optimal length of the wire depends the frequency you want to transmit on, but works with a few centimeters for local testing.
+
 ### Spark SDR - Software Defined Radio (SDR)
  - from: http://www.ihopper.org/radio/
  - for Hermes Lite and openHPSDR sdr radios.
