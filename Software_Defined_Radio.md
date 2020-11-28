@@ -59,6 +59,14 @@
  - uses leandvb a DVB-S demodulator
    - from: http://www.pabr.org/radio/leandvb/leandvb.en.html
 
+### Lime Suite - software collection supporting several hardware platforms based on the LMS7002M transceiver RFIC
+ - from: https://github.com/myriadrf/LimeSuite
+ - docs: http://wiki.myriadrf.org/Lime_Suite
+ - supports LimeSDR family of boards
+   - from: https://wiki.myriadrf.org/LimeSDR
+ - integration in SOAPYSDR
+ - can plot FFT
+
 ### lysdr - Simple software-defined radio
  - from: https://github.com/gordonjcp/lysdr
  - simple software-defined radio.
@@ -147,6 +155,8 @@
      - from: https://github.com/pothosware/SoapyUHD
    - SoapySDRVOLKConverters - support for VOLK-based type converters
      - from: https://github.com/pothosware/SoapyVOLKConverters
+   - SoapyLMS - support Limesdr
+     - see Lime Suite above
  
 ### SoapyRemote - Use any Soapy SDR remotely
  - from: https://github.com/pothosware/SoapyRemote
