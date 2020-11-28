@@ -129,6 +129,15 @@
  - from: https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/158-raspberry-pi-auto-wifi-hotspot-switch-direct-connection
  - Allows the Raspberry Pi to connect to a known wifi router or automatically generate a Non Internet Hotspot Access Point if no network is found.
 
+### CygnusRFI - RFI analysis tool for Ground Stations & Radio Telescopes
+ - from: https://github.com/0xCoto/CygnusRFI
+ - Radio Frequency Interference (RFI) analysis tool
+ - uses Python and GNU Radio Companion (GRC)
+ - Also carries out automated analysis of the recorded data, producing a series of averaged spectra covering a wide range of frequencies of interest.
+ - built for ground station operators, radio astronomers, amateur radio operators who wish to get an idea of how "radio-quiet" their environment is, using inexpensive instruments like SDRs.
+ - Integrates with SDRs that work with GRC
+   - https://wiki.gnuradio.org/index.php/Hardware
+
 ### wxtoimg - NOAA weather imaging software
  - from: https://wxtoimgrestored.xyz/beta/
  - Weather satellite (WXsat) signal to image decoder.
