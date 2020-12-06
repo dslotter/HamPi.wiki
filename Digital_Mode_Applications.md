@@ -13,8 +13,11 @@ AX.25 support is included in the Linux kernel.
  - Also protocol "Echo" for detecting and measuring your own radio signals reflected from the Moon.
  - These modes were all designed for making reliable, confirmed QSOs under extreme weak-signal conditions.
 
-### update_wsjtx_from_deb update_wsjtx_from_src - update to get latest version
+### update_wsjtx_from_deb, update_wsjtx_from_src - update to get latest version
  - from: https://github.com/dslotter/ham_radio_scripts
+ - Update WSJT-X using Debian package from Internet.
+ - Update WSJT-X using source code from Internet (when updating from deb does not work.)
+
 
  
 ### GridTracker - Graphical mapping companion program for WSJT-X or JTDX
