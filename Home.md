@@ -13,7 +13,7 @@ The Package categories:
 
 - [[General Ham Radio Applications | General_Ham_Radio_Applications]]
   - Main set of general tools.
-- [[Antenna Applications | Antenna_Ham_Radio_Applications]]
+- [[Antenna Applications | Antenna_Applications]]
   - Design and analysis software for Antennas.
 - [[Digital Mode Applications|Digital_Mode_Applications]]
   - Support for modes like JT65, JT9, T10, FT8, FT4, WSPR.
