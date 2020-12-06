@@ -12,6 +12,10 @@ AX.25 support is included in the Linux kernel.
  - Implements communication protocols or "modes" called FT4, FT8, JT4, JT9, JT65, QRA64, ISCAT, MSK144, and WSPR.
  - Also protocol "Echo" for detecting and measuring your own radio signals reflected from the Moon.
  - These modes were all designed for making reliable, confirmed QSOs under extreme weak-signal conditions.
+
+### update_wsjtx_from_deb update_wsjtx_from_src - update to get latest version
+ - from: https://github.com/dslotter/ham_radio_scripts
+
  
 ### GridTracker - Graphical mapping companion program for WSJT-X or JTDX
  - from: https://tagloomis.com/grid-tracker/
