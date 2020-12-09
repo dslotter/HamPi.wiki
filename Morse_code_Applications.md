@@ -18,10 +18,10 @@
  - A small daemon using the pc parallel or serial port and simple transistor switch to output morse code to a transmitter from a text message sent to it via udp port 6789.
  - The program also uses the soundcard or PC speaker (console buzzer) to generate a sidetone.
 
-### eook2cw - convert ebooks to Morse MP3s/OGGs
+### ebook2cw - convert ebooks to Morse MP3s/OGGs
  - from: https://fkurz.net/ham/ebook2cw.html
  - Converts a plain text (ASCII, ISO 8859-1 or UTF-8) file (e. g. an ebook) to Morse code MP3 or OGG audio files.
- - Has a GUI eook2cwgui
+ - Has a GUI ebook2cwgui
 
 ### morse - training program aout morse-code for aspiring radio hams
  - from: http://www.catb.org/~esr/morse-classic/morse.html

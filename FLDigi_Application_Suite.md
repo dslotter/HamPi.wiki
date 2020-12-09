@@ -75,4 +75,6 @@ Fldigi includes all the popular modes, such as DominoEX, MFSK16, PSK31, and RTTY
  - from: http://www.w1hkj.com/
  - flwkey is a simple interface to the Winkeyer series of CW code generators.
  - It can be used with the Winkeyer 1.x and 2.x series and the RigExpert and others that use the K1EL chipset or emulate it's behavior.
- 
+
+### update_fldigi_suite - update to get latest version
+ - from: https://github.com/dslotter/ham_radio_scripts

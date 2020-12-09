@@ -1,3 +1,11 @@
+### Acarsdec -  multi-channels acars decoder with built-in rtl_sdr, airspy front end
+ - from: https://github.com/TLeconte/acarsdec
+ - _Aircraft Communications Addressing and Reporting System_ is a digital datalink system for transmission of short messages between aircraft and ground stations via airband radio or satellite.
+ - Multi-channel decoding is very useful with broadband devices such as the RTLSDR dongle,  AIRspy and SDRplay.
+ - Allows the user to directly monitor to up to 8 different frequencies simultaneously with very low cost hardware.
+   - error detection AND correction
+ - acarsserv is a companion program for acarsdec.
+   - listens to acars messages on UDP from one or more acarsdec processes and stores them in an sqlite database.
 
 ### CubicSDR - Software Defined Radio receiver
  - from: https://cubicsdr.com/
@@ -44,7 +52,21 @@
    - AM, FM demodulation, etc
    - capable of driving SDR transmitters in a reversed flow:
      - produces digital samples that are sent to a SDR transmitter to eventually produce an RF signal.
- 
+
+### leansdr - Receive DATV transmissions from the ISS with a RTL-SDR dongle
+ - from: https://github.com/pabr/leansdr
+ - Currently the main application is leandvb.
+ - uses leandvb a DVB-S demodulator
+   - from: http://www.pabr.org/radio/leandvb/leandvb.en.html
+
+### Lime Suite - software collection supporting several hardware platforms based on the LMS7002M transceiver RFIC
+ - from: https://github.com/myriadrf/LimeSuite
+ - docs: http://wiki.myriadrf.org/Lime_Suite
+ - supports LimeSDR family of boards
+   - from: https://wiki.myriadrf.org/LimeSDR
+ - integration in SOAPYSDR
+ - can plot FFT
+
 ### lysdr - Simple software-defined radio
  - from: https://github.com/gordonjcp/lysdr
  - simple software-defined radio.
@@ -70,6 +92,16 @@
    - For example, if you change your VFO frequency with a serial port, then you need to change quisk_hardware.py to send characters to the serial port.
    - The file quisk_hardware.py is written in the Python programming language and is easy to modify.
 
+### rpitx - general radio frequency transmitter for Raspberry Pi
+ - from: https://github.com/F5OEO/rpitx
+ - a general radio frequency transmitter for Raspberry Pi which doesn't require any other hardware unless filter to avoid intererence.
+ - made for educational on RF system. It has not been tested for compliance with regulations governing transmission of radio signals. 
+   - You are responsible for using your Raspberry Pi legally.
+ - can handle frequencies from 5 KHz up to 1500 MHz.
+ - forum: https://groups.io/g/rpitx
+ - Plug a wire on GPIO 4, (Pin 7 of the GPIO header). This acts as the antenna.
+   - Optimal length of the wire depends the frequency you want to transmit on, but works with a few centimeters for local testing.
+
 ### Spark SDR - Software Defined Radio (SDR)
  - from: http://www.ihopper.org/radio/
  - for Hermes Lite and openHPSDR sdr radios.
@@ -93,15 +125,38 @@
 ### SoapyAudio - Soapy SDR plugin for Audio devices
  - from: https://github.com/pothosware/SoapyAudio
  
-### SoapyHackRF - SoapySDR HackRF module
- - from: https://github.com/pothosware/SoapyHackRF
- 
 ### SoapyMultiSDR - Multi-device support module for SoapySDR
  - from: https://github.com/pothosware/SoapyMultiSDR
  - docs: https://github.com/pothosware/SoapyMultiSDR/wiki
  
 ### SoapyNetSDR - Soapy SDR module for NetSDR protocol
  - from: https://github.com/pothosware/SoapyNetSDR
+ - enables support for the following modules:
+   - SoapyHackRF - SoapySDR HackRF module
+     - from: https://github.com/pothosware/SoapyHackRF
+   - SoapyRTLSDR - Soapy SDR module for RTL SDR US dongle
+     - from: https://github.com/pothosware/SoapyRTLSDR
+   - SoapySDRFUNcube - support for the Funcube Dongles
+	 - from: https://github.com/pothosware/SoapyFCDPP
+	 - Support for original Funcube Dongle Pro receiver:
+	   - Covers 64 to 1700 MHz, 16 bit ADC, 96 kHz bandwidth.
+	 - Support for Funcube Dongle Pro+ receiver:
+	   - Covers 0.150 to 2000 MHz, 16 bit ADC with 192 kHz bandwidth.
+   - SoapySDROsmoSDR - support for OsmoSDR
+     - from: https://github.com/pothosware/SoapyOsmo/wiki
+   - SoapySDRPlay - support for SDRPlay
+	- from: https://github.com/pothosware/SoapySDRPlay
+   - SoapySDRPlutoSDR - support for Pluto SDR
+	 - from: https://github.com/pothosware/SoapyPlutoSDR
+	 - device - https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/ADALM-PLUTO.html
+   - SoapySDRRedPitaya - support for Red Pitaya SDR
+     - from: https://github.com/pothosware/SoapyRedPitaya
+   - SoapyUHD - support for Ettus ResearchUHD SDR
+     - from: https://github.com/pothosware/SoapyUHD
+   - SoapySDRVOLKConverters - support for VOLK-based type converters
+     - from: https://github.com/pothosware/SoapyVOLKConverters
+   - SoapyLMS - support Limesdr
+     - see Lime Suite above
  
 ### SoapyRemote - Use any Soapy SDR remotely
  - from: https://github.com/pothosware/SoapyRemote
@@ -114,13 +169,5 @@
    - aid in embedded-device development or a work-around for software issues,
    - adapt an IPv4 SDR for an IPv6 network.
  
-### SoapyRTLSDR - Soapy SDR module for RTL SDR US dongle
- - from: https://github.com/pothosware/SoapyRTLSDR
- - Detects the attached device .
- 
 ### SoapySDR - Vendor and platform neutral SDR support lirary
  - from: https://github.com/pothosware/SoapySDR
- 
-### SoapySDRPlay - Soapy SDR module for SDRPlay
- - from: https://github.com/pothosware/SoapySDRPlay
- 
