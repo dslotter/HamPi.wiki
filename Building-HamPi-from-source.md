@@ -7,24 +7,93 @@
 4. Populate HamPi/files directory with the SDRplay installer and JTDX (must be manually downloaded) as well as the ham radio wallpapers in HamPi/files/usr/share/rpd-wallpapers. Specifically these files should be present for the Raspberry Pi build:
 
 In HamPi/files:
-SDRplay_RSP_API-RPi-2.13.1.run
-jtdx-2.2.0-rc152_u_armhf.deb
+
+`SDRplay_RSP_API-RPi-2.13.1.run`
+
+`jtdx-2.2.0-rc152_u_armhf.deb`
+
 
 In HamPi/files/usr/share/rpd-wallpaper:
- 2300H_1600x1200_AM.jpg                              'Elecraft K3s Transceiver.jpg'            W1AW_Fall.jpg
- 7300_Wallpaper_1600x1200.jpg                        'FTDX 9000.jpg'                          'When all else fails - amateur radio.jpg'
- 7610_Wallpaper_1600x1200.jpg                        'HamPi Desktop Wallpaper.png'            'World CQ Zones.gif'
- 7800_1600x1200.jpg                                  'ICOM IC-9100.jpg'                       'Worlds Largest Radio Telescope.jpg'
- AMSATALTLOGO.png                                     ID31APlus_1600x1200.jpg                  baofeng.jpg
- ARES.png                                             InTheCommunity_Wallpaper_1600x1200.jpg   cubesat2.jpg
-'ARISS pic 1.jpg'                                    'Kenwood TS-2000.jpg'                     dstar_1600x1200.jpg
-'ARRL We Do That.jpg'                                'Kenwood TS-590.jpg'                      hf_1600x1200.jpg
-'Amateur Radio World Map and DXCC Country List.jpg'   Moonbounce.jpg                          'j-38 key.jpg'
-'Antennas Major Design Types.jpg'                     R30_Wallpaper_1600x1200.jpg              morse-code.jpg
- Band_Chart_Image_for_ARRL_Web.jpg                   'Space Antenna.jpg'                       r8600_Wallpaper_1600x1200.jpg
-'Callsign Prefix List International.jpg'             'Van mobile radio.jpg'                    raspberry-pi-logo.png
- DSTAR2_1600x1200_AM.jpg                             'Very Large Array.jpg'
- DSTAR_Wallpaper_1600x1200.jpg                        W100AW.jpg
+
+ `2300H_1600x1200_AM.jpg`
+
+ `Elecraft K3s Transceiver.jpg`
+
+ `W1AW_Fall.jpg`
+
+ `7300_Wallpaper_1600x1200.jpg`
+
+ `FTDX 9000.jpg`
+
+ `When all else fails - amateur radio.jpg`
+
+ `7610_Wallpaper_1600x1200.jpg`
+
+ `World CQ Zones.gif`
+
+ `7800_1600x1200.jpg`
+
+ `ICOM IC-9100.jpg`
+
+ `Worlds Largest Radio Telescope.jpg`
+
+ `AMSATALTLOGO.png`
+
+ `ID31APlus_1600x1200.jpg`
+
+ `baofeng.jpg`
+
+ `ARES.png`
+
+ `InTheCommunity_Wallpaper_1600x1200.jpg`
+
+ `cubesat2.jpg`
+
+ `ARISS pic 1.jpg`
+
+ `Kenwood TS-2000.jpg`
+
+ `dstar_1600x1200.jpg`
+
+ `ARRL We Do That.jpg`
+
+ `Kenwood TS-590.jpg`
+
+ `hf_1600x1200.jpg`
+
+ `Amateur Radio World Map and DXCC Country List.jpg`
+
+ `Moonbounce.jpg`
+
+ `j-38 key.jpg`
+
+ `Antennas Major Design Types.jpg`
+
+ `R30_Wallpaper_1600x1200.jpg`
+
+ `morse-code.jpg`
+
+ `Band_Chart_Image_for_ARRL_Web.jpg`
+
+ `Space Antenna.jpg`
+
+ `r8600_Wallpaper_1600x1200.jpg`
+
+ `Callsign Prefix List International.jpg`
+
+ `Van mobile radio.jpg`
+
+ `raspberry-pi-logo.png`
+
+ `DSTAR2_1600x1200_AM.jpg`
+
+ `Very Large Array.jpg`
+
+ `DSTAR_Wallpaper_1600x1200.jpg`
+
+ `W100AW.jpg`
+
+ `HamPi Desktop Wallpaper.png`
 
 NOTE: You are responsible for finding these wallpapers on the web.
 
