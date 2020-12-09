@@ -4,7 +4,7 @@
 
 `git clone https://github.com/dslotter/HamPi.git`
 
-4. Populate HamPi/files directory with the SDRplay installer and JTDX (must be manually downloaded) as well as the ham radio wallpapers in HamPi/files/usr/share/rpd-wallpapers. Specifically these files should be present for the Raspberry Pi build:
+4. Populate HamPi/files directory with the SDRplay driver installer (specifically listed under "Legacy software" as "RSP Control Library + Driver API 2.13 built June 20, 2018" and JTDX (Raspberry Pi) specifically listed as "JTDX v2.2.0-rc152" (must be manually downloaded) as well as the ham radio wallpapers in HamPi/files/usr/share/rpd-wallpapers. Specifically these files should be present for the Raspberry Pi build:
 
 In HamPi/files:
 
