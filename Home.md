@@ -1,6 +1,6 @@
 # Welcome to the Wiki for HamPi.
 #### (Version 1.2 documentation)
-[[https://raw.githubusercontent.com/dslotter/HamPi/master/files/usr/share/rpd-wallpaper/HamPi%20Desktop%20Wallpaper.png|width=400px]]
+[[https://raw.githubusercontent.com/dslotter/HamPi/master/files/usr/share/wallpapers/HamPi%20Desktop%20Wallpaper.png|width=400px]]
 
 The goal of this wiki is to document the HamPi Distribution with a broad overview of, and links to, all included programs.
 So Operators can see what each package is used for.
