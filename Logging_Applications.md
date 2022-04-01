@@ -59,4 +59,10 @@
  - Saves in a text file not a database.
  - Rig control via HamLib.
  
- 
+### upload_adif_log - update to get latest version
+ - from: https://github.com/dslotter/ham_radio_scripts
+ - Update newest ADIF log entries to eQSL.cc, ClubLog and Logbook of the World
+
+### qrz_callsign_reader - update to get latest info from qrz.com
+ - from: https://github.com/dslotter/ham_radio_scripts
+ - pull latest data from QRZ.com

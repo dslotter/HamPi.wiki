@@ -129,6 +129,15 @@
  - from: https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/158-raspberry-pi-auto-wifi-hotspot-switch-direct-connection
  - Allows the Raspberry Pi to connect to a known wifi router or automatically generate a Non Internet Hotspot Access Point if no network is found.
 
+### CygnusRFI - RFI analysis tool for Ground Stations & Radio Telescopes
+ - from: https://github.com/0xCoto/CygnusRFI
+ - Radio Frequency Interference (RFI) analysis tool
+ - uses Python and GNU Radio Companion (GRC)
+ - Also carries out automated analysis of the recorded data, producing a series of averaged spectra covering a wide range of frequencies of interest.
+ - built for ground station operators, radio astronomers, amateur radio operators who wish to get an idea of how "radio-quiet" their environment is, using inexpensive instruments like SDRs.
+ - Integrates with SDRs that work with GRC
+   - https://wiki.gnuradio.org/index.php/Hardware
+
 ### wxtoimg - NOAA weather imaging software
  - from: https://wxtoimgrestored.xyz/beta/
  - Weather satellite (WXsat) signal to image decoder.
@@ -279,7 +288,7 @@
  - Contains algorithms to demodulate and decode AIS messages sent by ships and coast stations.
  - You will need to connect it to the discriminator output of a VHF receiver to make it work.
 
-### HamClock - 
+### HamClock - display worldwide propogation etc
  - from: https://www.clearskyinstitute.com/ham/HamClock/
  - GUI HamClock by WB0OEW
  - Lots of useful info.
@@ -346,3 +355,14 @@
 ### wwl - Calculates distance and azimuth between two Maidenhead locators
  - from: https://www.qrz.com/db/VA3DB
  - Given two Maidenhead locators, wwl calculates distance (qrb) and azimuth.
+
+### Universal Ham Radio Remote (UHRR) - setup/use an amateur radio station remotely using a web browser
+ - from: https://github.com/F4HTB/Universal_HamRadio_Remote_HTML5
+ - Python server and HTML5 frontend provide a web interface to use your Transceiver for both RX and TX.
+ - Can use voice and CW plus some advanced functions of your radio.
+ - Use the speaker and microphone of your computer to communicate.
+ - Intended for remote use, it is not designed for use on the same computer as an interface even though it will likely work.
+ - You need: 
+   - a radio station compatible with Hamlib.
+   - a cat interface.
+   - a circuit making it possible to adapt the audio levels between the microphone input, the speaker output and the sound card (see url for diagrams)

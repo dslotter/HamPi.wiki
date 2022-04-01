@@ -1,3 +1,11 @@
+### Acarsdec -  multi-channels acars decoder with built-in rtl_sdr, airspy front end
+ - from: https://github.com/TLeconte/acarsdec
+ - _Aircraft Communications Addressing and Reporting System_ is a digital datalink system for transmission of short messages between aircraft and ground stations via airband radio or satellite.
+ - Multi-channel decoding is very useful with broadband devices such as the RTLSDR dongle,  AIRspy and SDRplay.
+ - Allows the user to directly monitor to up to 8 different frequencies simultaneously with very low cost hardware.
+   - error detection AND correction
+ - acarsserv is a companion program for acarsdec.
+   - listens to acars messages on UDP from one or more acarsdec processes and stores them in an sqlite database.
 
 ### CubicSDR - Software Defined Radio receiver
  - from: https://cubicsdr.com/
@@ -44,7 +52,21 @@
    - AM, FM demodulation, etc
    - capable of driving SDR transmitters in a reversed flow:
      - produces digital samples that are sent to a SDR transmitter to eventually produce an RF signal.
- 
+
+### leansdr - Receive DATV transmissions from the ISS with a RTL-SDR dongle
+ - from: https://github.com/pabr/leansdr
+ - Currently the main application is leandvb.
+ - uses leandvb a DVB-S demodulator
+   - from: http://www.pabr.org/radio/leandvb/leandvb.en.html
+
+### Lime Suite - software collection supporting several hardware platforms based on the LMS7002M transceiver RFIC
+ - from: https://github.com/myriadrf/LimeSuite
+ - docs: http://wiki.myriadrf.org/Lime_Suite
+ - supports LimeSDR family of boards
+   - from: https://wiki.myriadrf.org/LimeSDR
+ - integration in SOAPYSDR
+ - can plot FFT
+
 ### lysdr - Simple software-defined radio
  - from: https://github.com/gordonjcp/lysdr
  - simple software-defined radio.
@@ -69,6 +91,16 @@
  - If you have other receive hardware, then change the file quisk_hardware.py to connect your receiver to Quisk.
    - For example, if you change your VFO frequency with a serial port, then you need to change quisk_hardware.py to send characters to the serial port.
    - The file quisk_hardware.py is written in the Python programming language and is easy to modify.
+
+### rpitx - general radio frequency transmitter for Raspberry Pi
+ - from: https://github.com/F5OEO/rpitx
+ - a general radio frequency transmitter for Raspberry Pi which doesn't require any other hardware unless filter to avoid intererence.
+ - made for educational on RF system. It has not been tested for compliance with regulations governing transmission of radio signals. 
+   - You are responsible for using your Raspberry Pi legally.
+ - can handle frequencies from 5 KHz up to 1500 MHz.
+ - forum: https://groups.io/g/rpitx
+ - Plug a wire on GPIO 4, (Pin 7 of the GPIO header). This acts as the antenna.
+   - Optimal length of the wire depends the frequency you want to transmit on, but works with a few centimeters for local testing.
 
 ### Spark SDR - Software Defined Radio (SDR)
  - from: http://www.ihopper.org/radio/
@@ -123,6 +155,8 @@
      - from: https://github.com/pothosware/SoapyUHD
    - SoapySDRVOLKConverters - support for VOLK-based type converters
      - from: https://github.com/pothosware/SoapyVOLKConverters
+   - SoapyLMS - support Limesdr
+     - see Lime Suite above
  
 ### SoapyRemote - Use any Soapy SDR remotely
  - from: https://github.com/pothosware/SoapyRemote
