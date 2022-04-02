@@ -1,6 +1,6 @@
 # Welcome to the Wiki for HamPi.
 
-#### (Version 1.2 documentation)
+#### (Version 2.0 documentation)
 [[https://raw.githubusercontent.com/dslotter/HamPi/master/files/usr/share/wallpapers/HamPi%20Desktop%20Wallpaper.png|width=400px]]
 
 The goal of this wiki is to document the HamPi Distribution with a broad overview of, and links to, all included programs.
@@ -35,15 +35,73 @@ The Package categories:
 - [[Morse code Applications |Morse_code_Applications]]
   - Morse code rig control and training.
 
+Includes a deactivated Orca Screen reader.
+Includes support for the DRAWS Hat.
+
 Plus >30 desktop wallpapers.
 
 - [[Building HamPi from source |Building-HamPi-from-source]]
 - [[PowerPoint Presentation: Getting started with HamPi |Getting_started_with_HamPi.pptx]]
 
-### Raspberry Pi OS release notes for this version
-- https://downloads.raspberrypi.org/raspios_full_armhf/release_notes.txt
+### Raspberry Pi OS release notes for Debian Bullseye
+- https://www.raspberrypi.com/news/raspberry-pi-os-debian-bullseye/
+- https://downloads.raspberrypi.org/raspios_lite_armhf/release_notes.txt
 
-2020-12-02:
+Version 2.0 (2022-04-02:)
+  * *** Ported HamPi to Raspberry Pi OS Bullseye ***
+  * Updated to WSJT-X 2.5.3
+  * Updated to TQSL 2.5.9 (minor update)
+  * DroidStar has replaced DUDE-Star
+  * Put in new code to disable ORCA screen-reader software on startup
+  * Tucnak2 is now known as Tucnak
+  * Added missing dependencies for Patmenu2
+  * Many other applications updated from Internet
+
+Version 1.5 (2021-11-11:)
+  * Added SDR++ -- Brand new cross-platform and open source SDR software
+  * Added Cqrprop – Small application that displays propagation data from Paul, N0NBH website
+  * Added 10 10 QSO Logger – Logging software for Ten Ten International Users
+  * Added Lady Heather – GPS Monitoring software
+  * Added Atlcl – Arbitrary Transmission Line Calculator
+  * Added SoapySDRPlay3 - Soapy SDR module for SDRPlay3 API
+  * Updated to WSJT-X 2.5.0
+  * Updated BlueDV to version 1.0.0.9609 (most current version)
+  * Added version check to HamPi startup (to notify for new versions of HamPi)
+  * Fixed Orca screen reading software to be installed, but disabled
+  * Modified HamPi Ansible sources to retry transient download failures
+
+
+Version 1.4 (2021-06-22:)
+  * Base image: Raspbian OS Buster 2021-05-07 (Full release)
+  * Added DUDE-Star (D-Star, DMR, Fusion, etc.)
+  * Added wfview (control modern Icom ham radios)
+  * Added QDMR (DMR radio programming software)
+  * Added Reverse Beacon Network client
+  * Added Orca (screen reading software for blind hams)
+  * Updated WSJT-X
+  * Fixed WSJT-X locale issue
+  * Fixed one missing Help Menu in Desktop GUI
+  * Fixed Ansible templating
+  * Removed SDRAngel (temporarily)
+
+
+Version 1.3 (2021-03-24:)
+  * Base image: Raspbian OS Buster 2021-01-11 (Full release)
+  * Added Help Menus to Desktop GUI
+  * Added SKCCLogger
+  * Added Radio Explorer
+  * Added QrssPiG
+  * Added minimodem
+  * Added update_wsjtx_log.py
+  * Updated HamLib to 4.1
+  * Updated SDRPlay API
+  * Updated JTDX
+  * Updated SDRAngel
+  * Updated WSJT-X
+  * Many other applications updated from Internet
+  * Added patches to multiple project sources' for HamLib 4.1 internal name change.
+
+Version 1.2 (2020-12-02:)
   * PulseAudio now included and running by default
   * Bluealsa Bluetooth interface removed - Bluetooth audio is now handled by PulseAudio
   * LXPanel volume control plugin replaced with PulseAudio version

@@ -27,6 +27,21 @@
  - KLog provides QSO management, QSL management, DX-Cluster client, DXCC management, ClubLog integration, WSJT-X, DX-Marathon support and more.
  - Rig control via HamLib.
 
+### Radio Explorer - displays shortwave radio broadcast schedules
+ - from: http://www.eibispace.de/dx/
+ - Download current EiBi shortwave schedule
+
+### skcc - find possible QSO partners on the bands using reverse beacon network
+ - from: https://github.com/hmatuschek/skcc
+ - client for the reverse beacon network
+ - connects to network of monitoring stations and receives all spots.
+ - allows filter by spotter distance, band, speed and signal-to-noise ratio.
+ - you may specify "friends" to get a notification if a friend is active on the bands.
+
+### Ten Ten QSO Logger - updated
+ - from: https://n7yg.net/ham-radio/logger-update
+ - Contest logger
+
 ### tlf - Console based ham radio contest logger
  - from: https://tlf.github.io/
  - Lightweight curses based console mode with general logging and contest program.

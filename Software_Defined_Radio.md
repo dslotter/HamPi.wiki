@@ -53,6 +53,11 @@
    - capable of driving SDR transmitters in a reversed flow:
      - produces digital samples that are sent to a SDR transmitter to eventually produce an RF signal.
 
+### SparkSDR - Hermes Lite and Open HPSDR
+ - from: http://www.ihopper.org/radio/sparksdr2.htm
+ - sdr application for Hermes Lite and Open HPSDR compatible radios (Red Pitya, Apache labs)
+ - can run multiple radios
+
 ### leansdr - Receive DATV transmissions from the ISS with a RTL-SDR dongle
  - from: https://github.com/pabr/leansdr
  - Currently the main application is leandvb.
@@ -92,6 +97,12 @@
    - For example, if you change your VFO frequency with a serial port, then you need to change quisk_hardware.py to send characters to the serial port.
    - The file quisk_hardware.py is written in the Python programming language and is easy to modify.
 
+### QrssPiG - Headless QRSS grabber
+ - from: https://gitlab.com/hb9fxx/qrsspig
+ - Process I/Q stream from an rtl-sdr or HackRF device
+ - Process I/Q stream from a stereo audio input or audio stream from a mono audio input (must be 16 bit audio).
+ - Generate pretty horizontal or vertical waterfall graphs
+
 ### rpitx - general radio frequency transmitter for Raspberry Pi
  - from: https://github.com/F5OEO/rpitx
  - a general radio frequency transmitter for Raspberry Pi which doesn't require any other hardware unless filter to avoid intererence.
@@ -112,7 +123,13 @@
  - Transmission currently only works with the hermes lite.
  - Receive should work for other openHPSDR compatible radios but some features such as filter switching may not work.
 
-## SoapySDR - Suite of programs
+### SDR++ - The bloat-free SDR software
+ - from: https://github.com/AlexandreRouma/
+ - Multi VFO, Wide hardware support (both through SoapySDR and dedicated modules)
+ - SIMD accelerated DSP
+ - Full waterfall update when possible.
+
+### SoapySDR - Suite of programs
  - From: https://github.com/pothosware/SoapySDR/wiki
  - SoapySDR is an open-source generalized API and runtime library for interfacing with SDR devices.
  - SoapySDR is not intended to be a generalized hardware abstraction library.
@@ -171,3 +188,17 @@
  
 ### SoapySDR - Vendor and platform neutral SDR support lirary
  - from: https://github.com/pothosware/SoapySDR
+
+### LadyHeather - Disciplined Oscillator Control Program
+ - from: http://www.ke5fx.com/heather/readme.htm
+ - support for numerous receiver types. Heather will attempt to autodetect the receiver type at startup time
+ - significant number of Command-line Options
+ - documentation link (PDF) - http://www.ke5fx.com/heather/heather.pdf
+
+### OpenWebRX - multi-user SDR receiver software with a web interface.
+ - from: https://github.com/ha7ilm/openwebrx
+ - csdr based demodulators (AM/FM/SSB/CW/BPSK31), filter passband can be set from GUI,
+ - waterfall display can be shifted back in time,
+ - extensively uses HTML5 features like WebSocket, Web Audio API, and <canvas>,
+ - currently supports RTL-SDR, HackRF, SDRplay, AirSpy and many other devices, see the OpenWebRX Wiki,
+ - it has a 3D waterfall display

@@ -292,6 +292,10 @@
  - from: https://www.clearskyinstitute.com/ham/HamClock/
  - GUI HamClock by WB0OEW
  - Lots of useful info.
+
+### CQRPROP - shows propagation data from N0NBH website
+ - from: https://github.com/ok2cqr/cqrprop
+ - A small application that shows propagation data from Paul, N0NBH website http://www.hamqsl.com/solar.html on a Linux desktop.
  
 ### hamexam - Study guide for USA FCC amateur radio license examinations
  - from: https://www.qrz.com/db/AC6SL
@@ -366,3 +370,7 @@
    - a radio station compatible with Hamlib.
    - a cat interface.
    - a circuit making it possible to adapt the audio levels between the microphone input, the speaker output and the sound card (see url for diagrams)
+
+### QDMR - program DMR radios
+ - from: https://github.com/hmatuschek/qdmr
+ - GUI application and command line tool to program a wide variety of DMR radios

@@ -18,7 +18,12 @@ AX.25 support is included in the Linux kernel.
  - Update WSJT-X using Debian package from Internet.
  - Update WSJT-X using source code from Internet (when updating from deb does not work.)
 
-
+### minimodem - and FSK generator
+ - from: http://www.whence.com/minimodem/
+ - command-line program which decodes (or generates) audio modem tones at any specified baud rate,
+ - Uses various framing protocols.
+ - Acts as a general-purpose software FSK modem
+ - Includes support for various standard FSK protocols (Bell103, Bell202, RTTY, TTY/TDD, NOAA SAME, and Caller-ID)
  
 ### GridTracker - Graphical mapping companion program for WSJT-X or JTDX
  - from: https://tagloomis.com/grid-tracker/
@@ -111,6 +116,12 @@ AX.25 support is included in the Linux kernel.
  - So you can run it in a terminal window.
  - Has a spectrum display that makes tuning much easier. (original program only had a phase scope).
 
+### DroidStar - RX/TX D-Star, DMR, Fusion YSF/FCS, NXDN, P25, M17 and IAX
+ - from: https://github.com/nostar/DroidStar
+ - connects to M17, Fusion (YSF/FCS, DN and VW modes are supported), DMR, P25, NXDN, D-STAR (REF/XRF/DCS) reflectors
+ - and AllStar nodes (as an IAX2 client) over UDP.
+ - It is compatible with all of the AMBE USB devices out there (ThumbDV, DVstick 30, DVSI, etc).
+ - It also supports MMDVM modems and can be used as a hotspot, or as a stand-alone transceiver via direct mode to the MMDVM device.
  
 ### twpsk - a psk program
  - from: http://wa0eir.bcts.info/twpsk.html
@@ -119,3 +130,8 @@ AX.25 support is included in the Linux kernel.
  - Seek feature automatically tunes up or down the band to the next PSK signal.
  - Can copy up to 5 QSOs at once.
  - Interfaces with the twlog program.
+
+### wfview - control modern Icom ham radios
+ - from: https://wfview.org/
+ - wfview is a program developed by amateur radio enthusiasts to control modern Icom ham radios.
+ - provides controls that may be comfortably operated from a keyboard, mouse, or touch screen interface.

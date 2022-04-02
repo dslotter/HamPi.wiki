@@ -37,6 +37,10 @@
  - from: http://aluigi.altervista.org/mytoolz.htm
  - Simple tool for converting an input file to morse notation, like ...---... for SOS.
 
+### MorsePractice - koch method practice
+ - from: https://www.qsl.net/h/hz1jw//morse/
+ - Using a Java applet. From Martin Minow (K6MAM) SK.
+
 ### qrq - High speed Morse telegraphy trainer
  - from: https://fkurz.net/ham/qrq.html
  - Morse telegraphy trainer similar to the classic DOS version of Rufz by DL4MM.
