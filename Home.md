@@ -43,12 +43,13 @@ Plus >30 desktop wallpapers.
 - [[Building HamPi from source |Building-HamPi-from-source]]
 - [[PowerPoint Presentation: Getting started with HamPi |Getting_started_with_HamPi.pptx]]
 
+
 ### Raspberry Pi OS release notes for Debian Bullseye
 - https://www.raspberrypi.com/news/raspberry-pi-os-debian-bullseye/
 - https://downloads.raspberrypi.org/raspios_lite_armhf/release_notes.txt
 
-*Version 2.0 (2022-04-02)*
-  * __Ported HamPi to Raspberry Pi OS Bullseye*__
+**Version 2.0** _(2022-04-02)_
+  * __Ported HamPi to Raspberry Pi OS Bullseye__
   * Updated to WSJT-X 2.5.3
   * Updated to TQSL 2.5.9 (minor update)
   * DroidStar has replaced DUDE-Star
@@ -57,7 +58,7 @@ Plus >30 desktop wallpapers.
   * Added missing dependencies for Patmenu2
   * Many other applications updated from Internet
 
-*Version 1.5 (2021-11-11)*
+**Version 1.5** _(2021-11-11)_
   * Added SDR++ -- Brand new cross-platform and open source SDR software
   * Added Cqrprop – Small application that displays propagation data from Paul, N0NBH website
   * Added 10 10 QSO Logger – Logging software for Ten Ten International Users
@@ -71,7 +72,7 @@ Plus >30 desktop wallpapers.
   * Modified HamPi Ansible sources to retry transient download failures
 
 
-*Version 1.4 (2021-06-22)*
+**Version 1.4** _(2021-06-22)_
   * Base image: Raspbian OS Buster 2021-05-07 (Full release)
   * Added DUDE-Star (D-Star, DMR, Fusion, etc.)
   * Added wfview (control modern Icom ham radios)
@@ -85,7 +86,7 @@ Plus >30 desktop wallpapers.
   * Removed SDRAngel (temporarily)
 
 
-*Version 1.3 (2021-03-24)*
+**Version 1.3** _(2021-03-24)_
   * Base image: Raspbian OS Buster 2021-01-11 (Full release)
   * Added Help Menus to Desktop GUI
   * Added SKCCLogger
@@ -101,7 +102,7 @@ Plus >30 desktop wallpapers.
   * Many other applications updated from Internet
   * Added patches to multiple project sources' for HamLib 4.1 internal name change.
 
-*Version 1.2 (2020-12-02)*
+**Version 1.2** _(2020-12-02)_
   * PulseAudio now included and running by default
   * Bluealsa Bluetooth interface removed - Bluetooth audio is now handled by PulseAudio
   * LXPanel volume control plugin replaced with PulseAudio version
