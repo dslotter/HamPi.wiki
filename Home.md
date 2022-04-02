@@ -47,8 +47,8 @@ Plus >30 desktop wallpapers.
 - https://www.raspberrypi.com/news/raspberry-pi-os-debian-bullseye/
 - https://downloads.raspberrypi.org/raspios_lite_armhf/release_notes.txt
 
-Version 2.0 (2022-04-02:)
-  * *** Ported HamPi to Raspberry Pi OS Bullseye ***
+*Version 2.0 (2022-04-02)*
+  * __Ported HamPi to Raspberry Pi OS Bullseye*__
   * Updated to WSJT-X 2.5.3
   * Updated to TQSL 2.5.9 (minor update)
   * DroidStar has replaced DUDE-Star
@@ -57,7 +57,7 @@ Version 2.0 (2022-04-02:)
   * Added missing dependencies for Patmenu2
   * Many other applications updated from Internet
 
-Version 1.5 (2021-11-11:)
+*Version 1.5 (2021-11-11)*
   * Added SDR++ -- Brand new cross-platform and open source SDR software
   * Added Cqrprop – Small application that displays propagation data from Paul, N0NBH website
   * Added 10 10 QSO Logger – Logging software for Ten Ten International Users
@@ -71,7 +71,7 @@ Version 1.5 (2021-11-11:)
   * Modified HamPi Ansible sources to retry transient download failures
 
 
-Version 1.4 (2021-06-22:)
+*Version 1.4 (2021-06-22)*
   * Base image: Raspbian OS Buster 2021-05-07 (Full release)
   * Added DUDE-Star (D-Star, DMR, Fusion, etc.)
   * Added wfview (control modern Icom ham radios)
@@ -85,7 +85,7 @@ Version 1.4 (2021-06-22:)
   * Removed SDRAngel (temporarily)
 
 
-Version 1.3 (2021-03-24:)
+*Version 1.3 (2021-03-24)*
   * Base image: Raspbian OS Buster 2021-01-11 (Full release)
   * Added Help Menus to Desktop GUI
   * Added SKCCLogger
@@ -101,7 +101,7 @@ Version 1.3 (2021-03-24:)
   * Many other applications updated from Internet
   * Added patches to multiple project sources' for HamLib 4.1 internal name change.
 
-Version 1.2 (2020-12-02:)
+*Version 1.2 (2020-12-02)*
   * PulseAudio now included and running by default
   * Bluealsa Bluetooth interface removed - Bluetooth audio is now handled by PulseAudio
   * LXPanel volume control plugin replaced with PulseAudio version
