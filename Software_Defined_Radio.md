@@ -19,7 +19,11 @@
  - It is NOT a full featured program. It was designed to be simple so developers could spin off their own applications.
  - A further goal was to use only the stock functionality of Qt, ie no libraries or special drivers.
  - This limits CuteSDR to using only a network interface and will directly support the RFSPACE NetSDR and SDR-IP radios.
- 
+
+### F4HTBPanadapter - IQ Receiver Panadaptor Software (like KX3)
+ - from: https://github.com/F4HTB/F4HTBPanadapter
+ - software to create a panadapter for KX3 or other IQ receiver.
+
 ### GQRX - Software defined radio receiver
  - from: http://gqrx.dk/
  - Gqrx is an open source software defined radio receiver (SDR) powered by the GNU Radio and the Qt graphical toolkit.
@@ -81,6 +85,12 @@
  - Right-drag for bandspread tuning (1Hz steps).
  - Drag the sides of the yellow filter bar to adjust the bandpass filter upper and lower edges.
  - There are dropdowns to select locked, fast and slow AGC, wide and narrow filtering and USB/LSB demodulation.
+
+### PiHPSDR - UI for HPSDR compatible radios
+ - from: https://github.com/g0orx/pihpsdr
+ - user guide: html - https://usermanual.wiki/Document/piHPSDRControllerUsersGuide.1887086558/html
+ - user guide: pdf - https://usermanual.wiki/Document/piHPSDRControllerUsersGuide.1887086558/view
+ - built on wdsp
  
 ### quisk - Software Defined Radio (SDR)
  - from: http://james.ahlstrom.name/quisk/

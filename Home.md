@@ -1,6 +1,6 @@
 # Welcome to the Wiki for HamPi.
 
-#### (Version 2.0 documentation)
+#### (Version 3.0 documentation)
 [[https://raw.githubusercontent.com/dslotter/HamPi/master/files/usr/share/wallpapers/HamPi%20Desktop%20Wallpaper.png|width=400px]]
 
 The goal of this wiki is to document the HamPi Distribution with a broad overview of, and links to, all included programs.
@@ -47,6 +47,26 @@ Plus >30 desktop wallpapers.
 ### Raspberry Pi OS release notes for Debian Bullseye
 - https://www.raspberrypi.com/news/raspberry-pi-os-debian-bullseye/
 - https://downloads.raspberrypi.org/raspios_lite_armhf/release_notes.txt
+
+**Version 3.0** _(2022-05-30)_
+  * __Add HamPi support for 64-bit ARM *__
+  * __Add HamPC support for Xubuntu Impish *__
+  * Add IQ Receiver panadapter software: F4HTBPanadapter
+  * Add PiHPSDR application
+  * Add NOAA Apt Image Decoder
+  * Add Meteor Decoder
+  * Add "About HamPi" menu item
+  * Added Python module "watchdog"
+  * Update WSJT-X
+  * Update Gridtracker download URL (again)
+  * Update Radioexplorer database version
+  * Update version of wxWidgets
+  * HamPC now installs SDRPlay API3
+  * Cleanup code: remove redundant code
+  * Update and fixes for HamPC
+  * Lots of minor enhancements and fixes for HamPi and HamPC
+  * Lots of upgraded software
+  * SDRAngel temporarily removed
 
 **Version 2.0** _(2022-04-02)_
   * __Ported HamPi to Raspberry Pi OS Bullseye__

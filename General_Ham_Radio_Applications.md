@@ -248,6 +248,23 @@
  - Results are uploaded to a website so you can see if your MEPT beacon is received by this QRSS grabber.
  - 10 to 20 minute time interval repeats means stacking can strengthen weak signals.
 
+### Meteor Decoder - Weather satellite data
+ - from: https://github.com/artlav/meteor_decoder
+ - A portable decoder for METEOR M weather satellite LRPT signal
+ - Command line program
+ - Usage is: medet input_file output_name [OPTIONS]
+
+### NOAA APT image decoder
+ - from: https://github.com/martinber/
+ - docs: https://noaa-apt.mbernardi.com.ar/
+ - noaa-apt takes a recorded WAV file and decodes the image.
+ - Decode raw images from WAV files.
+ - Add map overlays with countries, states, provinces and lakes.
+ - Simple false color, Histogram equalization.
+ - can disable syncing and export every step of the decoding process, useful for corrupted recordings.
+ - Telemetry band reading.
+ - Rotate the output image, in case of ascending (South to North) passes.
+ 
 ### Xdx - tcp/ip DX-cluster and ON4KST chat client
  - from: https://github.com/N0NB/xdx, https://sourceforge.net/projects/xdxclusterclient/
  - A DX Cluster is a means for Amateur Radio operators to tell each other about DX stations in realtime.
