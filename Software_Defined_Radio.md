@@ -29,7 +29,7 @@
  - Gqrx is an open source software defined radio receiver (SDR) powered by the GNU Radio and the Qt graphical toolkit.
  - Gqrx supports many of the SDR hardware available, including Airspy, Funcube Dongles, rtl-sdr, HackRF and USRP devices.
  - Some features: 
-   - rocess I/Q data from the supported devices.
+   - process I/Q data from the supported devices.
    - Change frequency, gain and apply various corrections (frequency, I/Q balance).
    - AM, SSB, CW, FM-N and FM-W (mono and stereo) demodulators.
    - Special FM mode for NOAA APT.
