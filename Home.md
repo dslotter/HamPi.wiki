@@ -34,6 +34,8 @@ The Package categories:
   - Worldwide radio email.
 - [[Morse code Applications |Morse_code_Applications]]
   - Morse code rig control and training.
+- [[Updates between releases |Updates_between_releases]]
+  - Some package instructions for manual updates
 
 Includes a deactivated Orca Screen reader.
 Includes support for the DRAWS Hat.
