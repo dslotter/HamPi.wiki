@@ -8,6 +8,7 @@
   - Go to https://gridtracker.org/downloads/ and copy the correct link to use for the URL and file names below. You will find the download link under the section, "ARM / Raspberry Pi 3 & 4".
 
 _In this example, the GridTracker version is 1.22.0725 for arm32._
+
 3. wget "https://storage.googleapis.com/gt_download/v1.22.0725/GridTracker-1.22.0725-linux-arm32.tar.gz"
 4. tar -zxvf GridTracker-1.22.0725-linux-arm32.tar.gz
 5. sudo mv -i GridTracker-1.22.0725-linux-arm32 /usr/local/GridTracker
